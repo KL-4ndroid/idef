@@ -1,12 +1,5 @@
-# IMPACT — Rev.006
-**Trigger:** Cross-file change, unknown callers or contract change
-**Skip:** Isolated cosmetic edit with established scope
-**Input:** Target symbols, revision, change intent
-**Workflow:** Locate definitions and references; trace imports, callers, types, API/data contracts, config and tests; inspect reverse dependencies; mark dynamic or inaccessible edges unknown; propose minimal affected set
-**Tools:** Repository search, compiler, dependency graph
-**Evidence:** Paths/symbols, observed edges, unknowns, affected tests
-**Fallback:** Ask for relevant files; never claim complete graph
-**Exit:** Impact scope documented; unknown critical edges block risky writes
+# IMPACT · Rev.013
 
-## Rev.009 optional TypeScript adapter
-If Node and a trusted TypeScript installation are available, run `node tools/impact-ts.cjs ROOT TARGET` (TARGET is repository-relative). Read affected paths, map and warnings; inspect actual source and contracts before editing. Map entries are capped, not a token budget; omitted entries and unresolved edges require follow-up. Without tools, use repository search and report unknowns. Never execute untrusted project code or install dependencies without approval. This prototype is for isolated trusted fixtures, not hostile repositories.
+跨檔案或契約調整時，從目標符號找定義、直接與間接呼叫者、型別、設定、資料流和測試。列出需要檢查的檔案、相依證據與未知項目，回到原始碼確認後才改動。不可見的關鍵相依性會阻塞高風險寫入。
+
+可用程式庫搜尋，或在可信本機副本依 tools/README.md 使用選用的靜態分析。檢視省略項、動態載入、執行時設定與外部服務。無工具時以已提供的程式片段為限，必要時索取缺少的呼叫端。靜態圖不能保證完整涵蓋。
