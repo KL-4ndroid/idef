@@ -1,0 +1,26 @@
+{
+  "version": "R012",
+  "sha256": {
+    "CHANGELOG.md": "e235afd825d08d7b1d8e2e539e355924c5e0ce67ae8b018490e77fe6e41c053f",
+    "README.md": "af293645967d7e87fdf6be418150eccbd05e418bca6b6696cdecc60baf4f5fa8",
+    "START.md": "2fd180b86f4a0057090c91067726e8096a3007b88c81b04df94159b30375d9d6",
+    "skills/DEBUG.md": "802c3577f609324e78a65be77973d6e1b3310dcdc7f01c2fd393267450e8f129",
+    "skills/GUARD.md": "d9dffa97ce4469094e1031ab7a7727598868a8356a2575a7bee69bcbc44d8b29",
+    "skills/IMPACT.md": "1ac3e9940c377b747768f24a5331926d8bd31978b78c0c1dd65fe6a09d1626cd",
+    "skills/INDEX.md": "3d5d360b71bb8be8a7e4f655f41c94b8bc9a8ae45b342d910c2439816f58b61f",
+    "skills/PLAN.md": "46c9d3ed04ce15d27b5be38cbf275c9580fb8a77403c9755a392ed94ff8ed48d",
+    "skills/REVIEW.md": "2ef87dbf018bf8d600960bb89da3920842d86bb312c3466c488fc3197ba0dd16",
+    "skills/SPEC.md": "e418db8e410f06e0a0a7be32d3fa63c1def28aab728bca90a97cc5b73e47dbc3",
+    "skills/STATE.md": "10ca9a6b67e867fc52fd8e13d30119f5a0a7efefa77c1e8eb69d04ee9a417354",
+    "skills/TEST.md": "8b1db5c0ee928afcf5f67dfcc0728efd64fa12d1f324f0c24321fa2defec2ee9",
+    "skills/VERIFY.md": "149a8a23470838605a62a555ed18149483d890cc3f647b2c2004f2705e9c3976",
+    "tools/README.md": "101817e962a6aabd0304d90f0feadfa45d09291d506a5f9567aa8e90455043f7",
+    "tools/impact-ts.cjs": "6b6d12fe289cb84a5eb61375ccf0b378c171a3338ed973b4dc6cdaefcaa6ae97",
+    "tools/impact.py": "d91a7b76e2934c74494c58af2e801b9b2e8c9a8aaf9eb170cb661a7cc0b76754",
+    "tools/test-ts.cjs": "6b9d59215e5de0add9a03ad3f924c7b3f3a1d1295fd4686af492f559ed682902",
+    "tools/test_impact.py": "a33b9b865644a6f36889743728bcaa6876a43e07e2f1e6a8a8e25a37eddb5f73",
+    "tools/test_verify.py": "30f957647c30e05c0377719b762aa30534f713dfb996cfcbeaf4e32ba7efbb8c",
+    "tools/verify.py": "ec73a14ca9ae395148a9c6b892e1cdbc63a38d15b6507c1c39e469f98266e788",
+    "versions/IDEF-Lite-Native-R011.md": "b9525bf49770d0fab7df27ad0ffbbc8cac13a98c8a4c2e76c904c6334a85ac67"
+  }
+}
