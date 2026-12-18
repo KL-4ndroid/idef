@@ -1,10 +1,19 @@
 import unittest
-from native import custom, plan, reconcile, unique
+from native import ROOT, custom, plan, reconcile, unique
 
 
 class NativeTests(unittest.TestCase):
     old = dict(project='sample', task='t1', ref='dev', head='a' * 40, policy='5',
                environment='test', workspace='clean', receipts=['r1'])
+
+    def test_ready_to_paste(self):
+        revision = "98367ee3fe5fee0f2cc0e0182a68cb6d9dff539a"
+        short = (ROOT / 'QUICK.txt').read_text(encoding='utf-8')
+        inline = (ROOT / 'INLINE.txt').read_text(encoding='utf-8')
+        self.assertEqual(short, custom(revision))
+        self.assertTrue(inline.endswith((ROOT / 'START.md').read_text(encoding='utf-8')))
+        self.assertIn(revision, inline)
+        self.assertLess(len(inline), 1500)
 
     def test_only_start(self):
         self.assertEqual(list(plan(['小改動'])['files']), ['START.md'])

@@ -11,7 +11,7 @@ class Distribution(unittest.TestCase):
         self.expected = json.loads((ROOT / 'MANIFEST.json').read_text(encoding='utf-8'))
 
     def test_checkout(self):
-        self.assertEqual(verify(ROOT, self.expected), 24)
+        self.assertEqual(verify(ROOT, self.expected), 26)
 
     def test_changes_rejected(self):
         with TemporaryDirectory() as tmp:
@@ -20,7 +20,7 @@ class Distribution(unittest.TestCase):
                 dest = root / name
                 dest.parent.mkdir(parents=True, exist_ok=True)
                 dest.write_bytes((ROOT / name).read_bytes())
-            self.assertEqual(verify(root, self.expected), 24)
+            self.assertEqual(verify(root, self.expected), 26)
             start = root / 'START.md'
             start.write_bytes(start.read_bytes() + b'!')
             with self.assertRaises(ValueError):

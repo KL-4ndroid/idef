@@ -9,7 +9,7 @@ SKILLS = "DEBUG GUARD IMPACT PLAN REVIEW SPEC STATE TEST VERIFY".split()
 
 
 def snapshot(root):
-    names = ['CUSTOM.txt', 'START.md', 'CHANGELOG.md', 'README.md', 'versions/IDEF-Lite-Native-R011.md']
+    names = ['QUICK.txt', 'INLINE.txt', 'CUSTOM.txt', 'START.md', 'CHANGELOG.md', 'README.md', 'versions/IDEF-Lite-Native-R011.md']
     names += ['skills/' + name + '.md' for name in SKILLS + ['INDEX']]
     names += ['tools/' + name for name in (
         'README.md', 'native.py', 'test_native.py', 'verify.py', 'test_verify.py', 'impact.py',

@@ -3,7 +3,9 @@
   "sha256": {
     "CHANGELOG.md": "6abe75c867079a7e613b964c6e069b52699d56f6613ac2b2d6936e3b7979789a",
     "CUSTOM.txt": "f07e4700c1e49eddf3032512e9d37a719de6d62722073ccd5c44337a9be53e38",
-    "README.md": "1b7cefda82362d335b177b18157238cfc14022b6f9f8ffec6183a66daa8c3e87",
+    "INLINE.txt": "76a4b851648fc103222b9bef1cfc4530a23739023e4653325a8918b0e287b97d",
+    "QUICK.txt": "7c0ae35f7c4f25cef3d5ee838187bca0fc47ccf439057a3c0581dd688b7662a8",
+    "README.md": "5c136a8ed5b6f1a1350f29693ea594557559f3826a019d6d3ee36b0d18fd86c9",
     "START.md": "f969f95c4c41c41dd534489167df1cc8fe473a0fb39551449a6f058f0acc4bb7",
     "skills/DEBUG.md": "802c3577f609324e78a65be77973d6e1b3310dcdc7f01c2fd393267450e8f129",
     "skills/GUARD.md": "d9dffa97ce4469094e1031ab7a7727598868a8356a2575a7bee69bcbc44d8b29",
@@ -21,9 +23,9 @@
     "tools/native.py": "a20b7157ec4d21b1cba8836cd0e5600744e0b39f4639f582602fb458571fb4fd",
     "tools/test-ts.cjs": "6b9d59215e5de0add9a03ad3f924c7b3f3a1d1295fd4686af492f559ed682902",
     "tools/test_impact.py": "a33b9b865644a6f36889743728bcaa6876a43e07e2f1e6a8a8e25a37eddb5f73",
-    "tools/test_native.py": "43819c1d8c29251ee1f54b9f018f46cd75fb58dfda0215e3a0af834a569d6d76",
-    "tools/test_verify.py": "70dca59bc1687ce8b16b61223627e3a6fd02b9f92cfebbdc904a1701b4d2cb55",
-    "tools/verify.py": "6e517a60f53e750ae1c5d704b3ea9ead1327809c618c66328754775f8ae82702",
+    "tools/test_native.py": "759505690f04f41a2f8bd4bc042a5fbd5bb7b50684240ae7aeb864877a6b8229",
+    "tools/test_verify.py": "79e8f7773623581e0236edd304fe53e3bbca43e0767c97802f31e2dbe2dd3a92",
+    "tools/verify.py": "b725af5133c147ed3407e4b1c5bef96794972c0fe43b5c89d03ea574350da460",
     "versions/IDEF-Lite-Native-R011.md": "b9525bf49770d0fab7df27ad0ffbbc8cac13a98c8a4c2e76c904c6334a85ac67"
   }
 }
